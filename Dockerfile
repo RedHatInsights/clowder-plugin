@@ -17,7 +17,7 @@ RUN yarn build
 
 USER ${DEFAULT_CONTAINER_USER}
 
-FROM registry.access.redhat.com/hi/nginx:1.30.6-1794596186@sha256:3e332f55e250629b2cb6fe9df45ada87b169b0a366b2f8af246764c62fa869b2
+FROM registry.access.redhat.com/hi/nginx:1.30.8-1796839480@sha256:36a2bb4094e3d0460531dec7492909fbc5110187c77c7ae3170f0f1093b69bed
 
 ADD ./nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
