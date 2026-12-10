@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/nodejs:24.21.0-builder-1791559214 AS builder
+FROM registry.access.redhat.com/hi/nodejs:24.23.0-builder-1796839403 AS builder
 
 USER root
 RUN npm install -g corepack
